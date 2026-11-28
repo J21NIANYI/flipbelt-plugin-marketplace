@@ -12,8 +12,6 @@ MARKETPLACE = ROOT / ".agents" / "plugins" / "marketplace.json"
 PROVENANCE = ROOT / "SOURCE-PROVENANCE.json"
 EXPECTED = {
     "flipbelt-product-intelligence": 8,
-    "flipbelt-color-naming": 1,
-    "design-seamless-patterns": 1,
     "flipbelt-editorial-office": 8,
     "flipbelt-ai-asset-center": 2,
     "flipbelt-apparel-design-expert": 1,

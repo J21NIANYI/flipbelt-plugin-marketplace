@@ -1,7 +1,7 @@
 # FlipBelt public plugin marketplace rules
 
 - This repository is public. Never add credentials, tokens, cookies, private keys, employee data, production configuration, deployment scripts, or product knowledge content.
-- Keep the repository limited to the six approved employee plugins: `flipbelt-product-intelligence`, `flipbelt-color-naming`, `design-seamless-patterns`, `flipbelt-editorial-office` (approved on 2026-10-10), `flipbelt-ai-asset-center` (approved on 2026-10-15), and `flipbelt-apparel-design-expert` (approved on 2026-11-28).
+- The team marketplace registers four employee plugins: `flipbelt-product-intelligence`, `flipbelt-editorial-office`, `flipbelt-ai-asset-center`, and `flipbelt-apparel-design-expert`. Keep the standalone color-naming and seamless-pattern packages as workflow sources for Apparel Design Expert. Employees access both workflows from Apparel Design Expert.
 - Product and brand facts must come from the authenticated read-only FlipBelt Knowledge app; plugin prose must not embed product facts.
 - Keep `.agents/plugins/marketplace.json` as the marketplace source of truth.
 - Every plugin must retain `.codex-plugin/plugin.json`; every skill must retain `SKILL.md`.
