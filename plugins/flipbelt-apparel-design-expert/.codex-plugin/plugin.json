@@ -1,0 +1,23 @@
+{
+  "name": "flipbelt-apparel-design-expert",
+  "version": "1.0.0",
+  "description": "为运动服装设计提供统一入口，涵盖可编辑款式图、Tech Pack 工艺图、无缝印花、颜色命名和定制单。",
+  "author": {
+    "name": "FlipBelt"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "飞比特服装设计专家",
+    "shortDescription": "款式图、无缝印花、配色命名与定制单",
+    "longDescription": "为运动服装设计提供统一入口，涵盖可编辑款式图、Tech Pack 工艺图、无缝印花、颜色命名和定制单。",
+    "developerName": "FlipBelt",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "使用 $flipbelt-apparel-design-expert:guide-apparel-design 核对这款运动服装的版型、款式图和工艺细节。",
+      "使用 $flipbelt-apparel-design-expert:guide-apparel-design 为这款运动服装规划无缝印花和定制定位。"
+    ]
+  },
+  "repository": "https://github.com/J21NIANYI/flipbelt-plugin-marketplace",
+  "license": "Proprietary"
+}
