@@ -10,6 +10,8 @@ FlipBelt 员工使用的 ChatGPT 与 Codex 插件分发仓库。仓库保持公�
 - **飞比特知识库编辑部**：总编、产品、尺码、扩展知识、专栏、关系台、独立审校和交付八项职责；通过现有 FlipBelt Knowledge 核对当前发布内容，制作修改单、草稿及审校材料。获授权的本地编辑需要实际知识工作区；正式发布仍走现有管理员流程。
 - **FlipBelt AI 资产中心**：登记器梳理已有成果，孵化器探索工作需求；两个 Skill 共用资产中心的授权与版本确认规则。插件安装两项引导能力，连接器依赖见下文。
 
+- **飞比特服装设计专家**：以一个入口完成款式结构图、Tech Pack 技术视图、无缝印花、颜色命名和定制工艺单。项目所需人台和样衣资料由员工按授权提供。详见[使用说明](plugins/flipbelt-apparel-design-expert/README.md)。
+
 ## AI 资产中心连接要求
 
 `flipbelt-ai-asset-center` **0.2.0** 包含登记器与孵化器两项 Skills，通过 [必需 App 声明](plugins/flipbelt-ai-asset-center/.app.json) 引用独立注册的资产 App；manifest 的 apps 指向该文件，团队包不携带直接 MCP 配置。资产服务入口为 `https://jtzhzt.flipbeltchina.com/mcp`，实现提供 13 种业务工具，实际可见目录由本人授权 scope 决定。具体边界见 [CONNECTORS.md](plugins/flipbelt-ai-asset-center/CONNECTORS.md)。
