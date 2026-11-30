@@ -1,0 +1,4 @@
+interface:
+  display_name: "印花定制工艺单"
+  short_description: "用于客户来稿的服装印花定制出单，处理已有图案的衣身定位和实物尺寸、图案转曲、A3 工艺单及核对。"
+  default_prompt: "使用 $flipbelt-apparel-design-expert:flipbelt-custom-order 用客户已有标志图稿制作服装 A3 印花工艺单。"

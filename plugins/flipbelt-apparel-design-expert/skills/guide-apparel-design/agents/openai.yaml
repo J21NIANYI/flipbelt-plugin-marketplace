@@ -1,4 +1,4 @@
 interface:
-  display_name: "飞比特服装设计专家"
-  short_description: "组织运动服装制图、无缝印花、命名与工艺单"
-  default_prompt: "使用 $flipbelt-apparel-design-expert:guide-apparel-design 核对服装结构、印花与工艺交付。"
+  display_name: "服装设计意图识别"
+  short_description: "识别飞比特服装设计请求的意图。用于只说“帮我处理这款”而交付物不明，或同时要求做多个服装设计专项的情况。按交付物选择并协调插件内对应技能。"
+  default_prompt: "使用 $flipbelt-apparel-design-expert:guide-apparel-design 梳理这款服装需要哪些交付物和专项流程。"

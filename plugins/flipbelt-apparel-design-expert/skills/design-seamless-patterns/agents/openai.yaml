@@ -1,0 +1,4 @@
+interface:
+  display_name: "无缝图案设计"
+  short_description: "用于服装满版印花、四方连续纹样、连续拼花、图案改色或接缝验收，交付可拼接的重复单元、预览或验缝结论。"
+  default_prompt: "使用 $flipbelt-apparel-design-expert:design-seamless-patterns 检查满版印花的连续拼接和接缝。"

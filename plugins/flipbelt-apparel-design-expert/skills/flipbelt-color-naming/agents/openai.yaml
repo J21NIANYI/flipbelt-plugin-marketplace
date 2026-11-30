@@ -1,0 +1,4 @@
+interface:
+  display_name: "服装颜色命名"
+  short_description: "为服装、装备和色卡生成或审核中文颜色名、配色组名及系列主题名。明确要求中文色卡时执行色卡本地化。"
+  default_prompt: "使用 $flipbelt-apparel-design-expert:flipbelt-color-naming 给这组跑步服装配色起中文商品名。"

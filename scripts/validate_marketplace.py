@@ -14,7 +14,7 @@ EXPECTED = {
     "flipbelt-product-intelligence": 8,
     "flipbelt-editorial-office": 8,
     "flipbelt-ai-asset-center": 2,
-    "flipbelt-apparel-design-expert": 1,
+    "flipbelt-apparel-design-expert": 5,
 }
 SEMVER = re.compile(r"^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$")
 SECRET = re.compile(

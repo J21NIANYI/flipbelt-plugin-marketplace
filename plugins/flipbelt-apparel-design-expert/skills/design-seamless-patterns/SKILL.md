@@ -1,3 +1,8 @@
+---
+name: design-seamless-patterns
+description: "用于服装满版印花、四方连续纹样、连续拼花、图案改色或接缝验收，交付可拼接的重复单元、预览或验缝结论。"
+---
+
 # Design Seamless Patterns
 
 先识别当前任务，再组织提示词。把视觉设计与无缝验证分开；不要把历史实例的风格、比例、颜色或构图带入无关任务。
