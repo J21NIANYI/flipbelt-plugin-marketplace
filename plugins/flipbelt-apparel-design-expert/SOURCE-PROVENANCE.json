@@ -1,92 +1,92 @@
 {
   "role": "team-skill-package",
   "target_plugin": "flipbelt-apparel-design-expert",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "workflow_sources": {
-    "skills/guide-apparel-design/references/seamless-patterns/workflow.md": {
+    "skills/design-seamless-patterns/SKILL.md": {
       "source": "design-seamless-patterns/SKILL.md",
       "source_sha256": "a6ba2dd45d884a8aab29241d3ab1632659dce9b836b713889081d8d429ff096b",
-      "file_sha256": "34e18ad2e20d5fd7ed12f1862557a6af9e42b825f835792f2a53995f4790fdf7"
+      "file_sha256": "7a9c49417f6016f830852c6d04b93a1d847a118668baa085674a52cbd03acbac"
     },
-    "skills/guide-apparel-design/references/seamless-patterns/references/controlled-irregularity.md": {
+    "skills/design-seamless-patterns/references/controlled-irregularity.md": {
       "source": "design-seamless-patterns/references/controlled-irregularity.md",
       "source_sha256": "f0e04f6c7d21f1d6f191469d9ec8448f62dce2d51642f23f847bc67b5e7182a1",
       "file_sha256": "f0e04f6c7d21f1d6f191469d9ec8448f62dce2d51642f23f847bc67b5e7182a1"
     },
-    "skills/guide-apparel-design/references/seamless-patterns/references/directional-linework.md": {
+    "skills/design-seamless-patterns/references/directional-linework.md": {
       "source": "design-seamless-patterns/references/directional-linework.md",
       "source_sha256": "5efea7581149474ce9c0303e5fd9a91b961f421c2aca5b2f91598312f1428c5e",
       "file_sha256": "5efea7581149474ce9c0303e5fd9a91b961f421c2aca5b2f91598312f1428c5e"
     },
-    "skills/guide-apparel-design/references/seamless-patterns/references/interwoven-glyphs.md": {
+    "skills/design-seamless-patterns/references/interwoven-glyphs.md": {
       "source": "design-seamless-patterns/references/interwoven-glyphs.md",
       "source_sha256": "376a0514c4d63b644bacfd94e0b88479ed9bcc4d64b6ff217c451339d2e45c5f",
       "file_sha256": "376a0514c4d63b644bacfd94e0b88479ed9bcc4d64b6ff217c451339d2e45c5f"
     },
-    "skills/guide-apparel-design/references/seamless-patterns/references/pixel-grid.md": {
+    "skills/design-seamless-patterns/references/pixel-grid.md": {
       "source": "design-seamless-patterns/references/pixel-grid.md",
       "source_sha256": "0cd30f655e418f929c5464d60cd471c976ec395bef2e5dd11034685480593622",
       "file_sha256": "0cd30f655e418f929c5464d60cd471c976ec395bef2e5dd11034685480593622"
     },
-    "skills/guide-apparel-design/references/seamless-patterns/references/precision-edit.md": {
+    "skills/design-seamless-patterns/references/precision-edit.md": {
       "source": "design-seamless-patterns/references/precision-edit.md",
       "source_sha256": "722703b74a80af7dc1f6cbd87312965e479ff920b805e4525de84dba2f871843",
       "file_sha256": "722703b74a80af7dc1f6cbd87312965e479ff920b805e4525de84dba2f871843"
     },
-    "skills/guide-apparel-design/references/seamless-patterns/references/seam-validation.md": {
+    "skills/design-seamless-patterns/references/seam-validation.md": {
       "source": "design-seamless-patterns/references/seam-validation.md",
       "source_sha256": "b50f85c5e53af8a0b63b8d462f3565287173a4f79d93ad8a82d56dc026b0cbdd",
       "file_sha256": "b50f85c5e53af8a0b63b8d462f3565287173a4f79d93ad8a82d56dc026b0cbdd"
     },
-    "skills/guide-apparel-design/references/seamless-patterns/references/soft-fluid-halftone.md": {
+    "skills/design-seamless-patterns/references/soft-fluid-halftone.md": {
       "source": "design-seamless-patterns/references/soft-fluid-halftone.md",
       "source_sha256": "5b72b9df58cd59439829cca40d0d76d9280914dde0ec2484e2b0a75c98da98c4",
       "file_sha256": "5b72b9df58cd59439829cca40d0d76d9280914dde0ec2484e2b0a75c98da98c4"
     },
-    "skills/guide-apparel-design/references/color-naming/workflow.md": {
+    "skills/flipbelt-color-naming/SKILL.md": {
       "source": "flipbelt-color-naming/SKILL.md",
       "source_sha256": "0de91daa299fd703db3410d69f6c8645a6bcf207faf56cd09c796d9202b79fa7",
-      "file_sha256": "d878246f23d65f7d16ffcf45685375647d1cc6a4d04df4aae3ea600609cf45bc"
+      "file_sha256": "5c465377067608618b3016c1833db3f7d018215fd0fce6489af37c657fedd0b0"
     },
-    "skills/guide-apparel-design/references/color-naming/references/examples.md": {
+    "skills/flipbelt-color-naming/references/examples.md": {
       "source": "flipbelt-color-naming/references/examples.md",
       "source_sha256": "46a7da4e14aa8d4f12d20e01e886cb09d258b796daca976ccd9f66757cb5fd72",
       "file_sha256": "46a7da4e14aa8d4f12d20e01e886cb09d258b796daca976ccd9f66757cb5fd72"
     },
-    "skills/guide-apparel-design/references/color-naming/references/legacy-full-guide.md": {
+    "skills/flipbelt-color-naming/references/legacy-full-guide.md": {
       "source": "flipbelt-color-naming/references/legacy-full-guide.md",
       "source_sha256": "1266cd643e4064bedeebb85db27973a8ddbd3cc916493350c393bdcf721efbc7",
       "file_sha256": "1266cd643e4064bedeebb85db27973a8ddbd3cc916493350c393bdcf721efbc7"
     },
-    "skills/guide-apparel-design/references/color-naming/references/lexicon.md": {
+    "skills/flipbelt-color-naming/references/lexicon.md": {
       "source": "flipbelt-color-naming/references/lexicon.md",
       "source_sha256": "e994e16f8fad8e416dabe436ee65de4a13cf0d83f05d83611357b9e41c7e4ac0",
       "file_sha256": "e994e16f8fad8e416dabe436ee65de4a13cf0d83f05d83611357b9e41c7e4ac0"
     },
-    "skills/guide-apparel-design/references/color-naming/references/pantone-translation.md": {
+    "skills/flipbelt-color-naming/references/pantone-translation.md": {
       "source": "flipbelt-color-naming/references/pantone-translation.md",
       "source_sha256": "e76c2b6dcbbc80ed8d21115dab8c00dba69cfe2adf035f3dd1f4b68d9328e766",
       "file_sha256": "e76c2b6dcbbc80ed8d21115dab8c00dba69cfe2adf035f3dd1f4b68d9328e766"
     },
-    "skills/guide-apparel-design/references/apparel-flats/workflow.md": {
+    "skills/flipbelt-apparel-flats/SKILL.md": {
       "source": "flipbelt-apparel-flats/SKILL.md",
       "source_sha256": "0419e68c1fdc0ff479b576b964e207f8eb87986b1b0f60474a5e91758f06aa5c",
-      "file_sha256": "5066a158917ae17b9edd8832bbcbd86068242dbb52c67b6725f619934f9095b2"
+      "file_sha256": "12a89a03ca9147037f6e50746c9d21a6e4aad85933df5a332409c878d10d20a5"
     },
-    "skills/guide-apparel-design/references/apparel-flats/references/visual-review.md": {
+    "skills/flipbelt-apparel-flats/references/visual-review.md": {
       "source": "flipbelt-apparel-flats/references/visual-review.md",
       "source_sha256": "2d913b2150a08195642026f69b05fc55bea8059835e0f21b8edd942e21de4abb",
       "file_sha256": "958b0296a5dab3c76084493010b2abf61d94f20f3b08c34698b6468621ab0ec3"
     },
-    "skills/guide-apparel-design/references/apparel-flats/scripts/check_svg.py": {
+    "skills/flipbelt-apparel-flats/scripts/check_svg.py": {
       "source": "flipbelt-apparel-flats/scripts/check_svg.py",
       "source_sha256": "0b50721ddb5e1924adb04ed2427e3ae43e9f0398c6b6cf78bff5bffce32994eb",
       "file_sha256": "0b50721ddb5e1924adb04ed2427e3ae43e9f0398c6b6cf78bff5bffce32994eb"
     },
-    "skills/guide-apparel-design/references/custom-order/workflow.md": {
+    "skills/flipbelt-custom-order/SKILL.md": {
       "source": "flipbelt-custom-order/SKILL.md",
       "source_sha256": "a774d52daf005e25c5dd4965c27e3d26dc47f23be8cae8c396be4e454db59af8",
-      "file_sha256": "95e44371bbebda27df12041b5c25924603b0dbd3b5b4f745a443568e6e01f5ec"
+      "file_sha256": "51b2832cd4bed53954ccb96fef324d9b5b8d5c886bfc697d6a86c6f92c10de7d"
     }
   }
 }

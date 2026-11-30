@@ -1,0 +1,4 @@
+interface:
+  display_name: "服装技术平面图"
+  short_description: "绘制、修订或审查可编辑服装款式平面图、结构 SVG、正背侧视图、线迹和 Tech Pack。用于还原版型、检查裁片比例及工艺细节。"
+  default_prompt: "使用 $flipbelt-apparel-design-expert:flipbelt-apparel-flats 绘制跑步背心的正背面和工艺视图。"

@@ -1,3 +1,8 @@
+---
+name: flipbelt-apparel-flats
+description: "绘制、修订或审查可编辑服装款式平面图、结构 SVG、正背侧视图、线迹和 Tech Pack。用于还原版型、检查裁片比例及工艺细节。"
+---
+
 # FlipBelt 服装技术平面图
 
 ## 起稿前取得基准
@@ -28,7 +33,7 @@
 
 ### 检查 SVG
 
-在此工作流所在目录运行下面的命令。
+在技能目录运行下面的命令。
 
 ```text
 python scripts/check_svg.py --require-leaders "路径/交付.svg"
