@@ -56,7 +56,7 @@ FlipBelt 员工使用的 ChatGPT 与 Codex 插件分发仓库。仓库保持公�
 
 ## 来源基线
 
-Product Intelligence 的 `shared/` 与 `skills/` 从本地唯一真源 `flipbelt-product-intelligence@8e4464714739af90550355b65c1a829e4c8c0b53` 单向同步，源版本为 `0.3.0`。本仓只保留团队插件名、分发 SemVer、Workspace `.app.json`、Marketplace 清单、公开说明和验证适配；完整来源与同步树摘要见 `SOURCE-PROVENANCE.json`。
+Product Intelligence 的 `shared/` 与 `skills/` 从本地唯一真源 `flipbelt-product-intelligence@6b1c361f6fc48db5c4230c70a2ab1f5714eb6173` 单向同步，源版本为 `0.4.0`。本仓只保留团队插件名、分发 SemVer、Workspace `.app.json`、Marketplace 清单、公开说明和验证适配；完整来源与同步树摘要见 `SOURCE-PROVENANCE.json`。
 
 编辑部团队版 `1.2.0` 从私有编辑部分发基线单向生成。八项 Skill 入口及领域写作/审校规则保持同步；团队适配仅保留只读知识入口，不包含私有连接声明、写入工具入口、内部术语库、本机凭据工具或历史发布快照。差异、来源哈希和更新方法见 [编辑部分发说明](plugins/flipbelt-editorial-office/README.md)。
 
