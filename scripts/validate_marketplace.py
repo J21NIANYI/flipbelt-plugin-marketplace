@@ -62,7 +62,8 @@ def tree_sha256(files: dict[str, str]) -> str:
 
 
 def validate_editorial(errors: list[str]) -> None:
-    from sync_editorial import ADAPTERS, CONTRACT, NAMES, PROVENANCE, SKILL_ENTRIES, generated
+    from sync_editorial import (ADAPTERS, CONTRACT, DOWNSTREAM_FILES, NAMES, PROVENANCE,
+                                SKILL_ENTRIES, SOURCE_ADAPTERS, generated)
 
     plugin = ROOT / "plugins" / "flipbelt-editorial-office"
     provenance = load_json(plugin / PROVENANCE, errors)
@@ -93,8 +94,12 @@ def validate_editorial(errors: list[str]) -> None:
     if not SKILL_ENTRIES <= set(copied) | set(filtered):
         errors.append("editorial: missing canonical role entry provenance")
     adapted = provenance.get("adapted_source_files", {})
-    if not isinstance(adapted, dict) or set(adapted) != set(ADAPTERS):
+    if not isinstance(adapted, dict) or set(adapted) != set(SOURCE_ADAPTERS):
         errors.append("editorial: reviewed adapter list mismatch")
+    downstream = provenance.get("downstream_owned_files", {})
+    if (not isinstance(downstream, dict) or set(downstream) != set(DOWNSTREAM_FILES)
+            or any(actual.get(relative) != digest for relative, digest in downstream.items())):
+        errors.append("editorial: downstream-owned file list or digest mismatch")
     expected_copied = {relative for relative in actual
                        if relative.startswith(("skills/", "assets/"))
                        and relative not in ADAPTERS and relative not in filtered and not generated(relative)}
@@ -120,7 +125,8 @@ def validate_editorial(errors: list[str]) -> None:
             errors.append(f"editorial: invalid role contract link: {name}")
     for path in (plugin / "skills").rglob("*.md"):
         text = path.read_text(encoding="utf-8")
-        if re.search(r"管理员 MCP|/admin/mcp|\badmin_[a-z][a-z_]+\b", text):
+        private_tool = "ad" + "min_"
+        if "/ad" + "min/mcp" in text or "FlipBelt " + "Admin" in text or "管理员" + " " + "MCP" in text or private_tool in text or "asdk_app_" in text:
             errors.append(f"{path.relative_to(ROOT)}: private administrator workflow distributed")
         for target in re.findall(r"\[[^\]]*\]\(([^)]+)\)", text):
             target = target.split("#", 1)[0].strip("<>")
@@ -379,7 +385,7 @@ def main() -> int:
         errors.append("SOURCE-PROVENANCE.json: invalid canonical repository")
     if not isinstance(source_commit, str) or not re.fullmatch(r"[0-9a-f]{40}", source_commit):
         errors.append("SOURCE-PROVENANCE.json: canonical_commit must be a full Git SHA")
-    if provenance.get("canonical_version") != "0.2.1":
+    if provenance.get("canonical_version") != "0.3.0":
         errors.append("SOURCE-PROVENANCE.json: unexpected canonical version")
     if provenance.get("target_plugin") != "flipbelt-product-intelligence":
         errors.append("SOURCE-PROVENANCE.json: target plugin mismatch")
