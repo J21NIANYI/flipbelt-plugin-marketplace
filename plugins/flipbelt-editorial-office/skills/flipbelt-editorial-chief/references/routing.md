@@ -2,7 +2,7 @@
 | 意图/对象 | 负责 Skill |
 |---|---|
 | 产品正文、Header、内部 brand_base、产品资料入库 | [product-editor](../../flipbelt-product-editor/SKILL.md) |
-| size_guide、完整规格、推荐表、口袋逐尺码数据 | [size-editor](../../flipbelt-size-editor/SKILL.md) |
+| size_guide、完整规格、推荐表、腰围推演、样衣验证、口袋逐尺码数据 | [size-editor](../../flipbelt-size-editor/SKILL.md) |
 | 明确创建/修订/核验扩展知识 | [extended-editor](../../flipbelt-extended-editor/SKILL.md) |
 | 专栏原稿整理或专栏写作 | [column-editor](../../flipbelt-column-editor/SKILL.md) |
 | 引用检查、canonical、Alias、断链、候选 | [reference-desk](../../flipbelt-reference-desk/SKILL.md) |

@@ -31,3 +31,9 @@ V1 archive 不改写；只有显式历史追溯任务读取历史规则。迁移
 
 ## 本机 CLI 接入
 已授权本地编辑后自动执行 [fbkb 操作契约](knowledge-operations.md) 的基线保留、校验、预览与差异；JSON 本地检查不要求生产连接。远程 Revision 提交单独授权，插件不授予生产启用或 Release 激活权限。
+
+## 只读分发中的任务与交付
+
+总编按[对象路由](routing.md)加载对应技能。L2–L4 参照[任务记录](job-template.md)锁定范围与基线。核对历史资料时读[历史来源](../../flipbelt-product-editor/references/history-routing.md)，查术语时读[术语查询](../../flipbelt-reference-desk/references/term-library.md)。
+
+作者自查后交独立审校，审校者只读核对原始依据与对象差异，按[检查指引](../../flipbelt-editorial-review/references/validation.md)记录实际覆盖情况。未完成独立复核时标明待复核。交付时读[交付规则](../../flipbelt-editorial-delivery/references/delivery-policy.md)，动态文章加读[HTML 交接](../../flipbelt-editorial-delivery/references/html-publishing.md)。只读连接不能写入或发布。

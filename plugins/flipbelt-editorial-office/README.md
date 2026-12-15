@@ -1,6 +1,6 @@
 # 飞比特知识库编辑部团队分发
 
-版本 `1.1.0`，包含总编、产品、尺码、扩展知识、专栏、关系台、独立审校和交付八项技能。安装后新建聊天，以编辑部入口说明目标知识、来源材料及期望交付。
+版本 `1.2.0`，包含总编、产品、尺码、扩展知识、专栏、关系台、独立审校和交付八项技能。安装后新建聊天，以编辑部入口说明目标知识、来源材料及期望交付。
 
 ## 使用条件
 
@@ -12,15 +12,15 @@
 
 ## 维护来源
 
-领域规则在个人编辑部插件维护。团队市场从该来源同步八项 `SKILL.md`、领域政策、审校表、模板和图标。团队适配覆盖工作区发现、App 读取、检查与交付、历史资料与术语查询入口。专用管理步骤、内部词库、旧 release 快照、本机路径和远程 HTTP helper 留在个人维护源。
+领域规则在私有编辑部分发包维护。团队市场从该基线同步八项 `SKILL.md`、领域政策、审校表、模板和图标。团队适配覆盖工作区发现、只读知识、检查与交付、历史资料与术语查询入口。私有连接、管理工具名、操作步骤、内部词库、旧 release 快照、本机路径和远程 HTTP helper 均不进入本包。
 
 `SOURCE-PROVENANCE.json` 记录完整源快照摘要、逐文件来源与复制/适配清单。团队适配文件在这里维护；领域规则须先改唯一维护源，不能直接在下游扩展。
 
 更新时从市场仓库根运行：
 
 ```powershell
-python -X utf8 scripts/sync_editorial.py --source <已确认的个人编辑部插件根目录>
-python -X utf8 scripts/sync_editorial.py --source <已确认的个人编辑部插件根目录> --check
+python -X utf8 scripts/sync_editorial.py --source <已确认的私有编辑部分发插件根目录>
+python -X utf8 scripts/sync_editorial.py --source <已确认的私有编辑部分发插件根目录> --check
 python -X utf8 scripts/validate_marketplace.py
 ```
 
