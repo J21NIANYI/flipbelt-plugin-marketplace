@@ -1,6 +1,6 @@
 ---
 name: flipbelt-size-editor
-description: Create or revise FlipBelt V2 size_guide pages from matching season and product specifications; maintain measurement semantics, summary tables, size recommendations and lower-body pocket partitions. Plan waist-led fit research and sample trials separately from published guidance.
+description: Create or revise FlipBelt V2 size_guide pages from matching season and product specifications; maintain measurement semantics, summary tables, size recommendations and lower-body pocket partitions. Retrieve the active seasonal sizing procedure. Separate provisional fitting, purchase guidance and technical data.
 ---
 
 # 飞比特尺码编辑
@@ -9,4 +9,4 @@ description: Create or revise FlipBelt V2 size_guide pages from matching season 
 
 ## 腰围选码与试穿研究
 
-明确要求推演时读[腰围选码研究与样衣验证](references/waist-fit-research.md)，交付独立试算表与验证计划。正式编辑只采纳已确认的当季推荐关系。两类任务同时出现时分开交付，研究表不进入保存或发布流程。
+先通过当前知识连接读取当季《尺码制定标准流程》专栏、目标产品页和对应规格页全文，核对适用范围、内容版本与样衣阶段。首次建页须单列原始规格和经确认的推荐依据。流程不提供跨款默认参数。按[研究与试穿](references/waist-fit-research.md)区分研究、内部首试和销售指引。研究稿不直接上线。用户明确指定的内部首试版须标明可见范围、未验分支和定版条件。
