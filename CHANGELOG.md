@@ -1,5 +1,10 @@
 # Changelog
 
+## Product Intelligence 1.4.0 - 2026-12-18
+
+- Use the current read-only Knowledge connector across all domains. Replace offline fit predictions with page and release checks.
+- Editorial Office 1.3.0 checks sizing tables and fit notes against the applicable seasonal workflow. Apparel Design Expert 1.2.0 routes fit questions to Sizing.
+
 ## Editorial Office 1.1.0 - 2026-11-16
 
 - Sync the eight editorial roles and current product-page authoring and review rules from the maintained personal plugin.

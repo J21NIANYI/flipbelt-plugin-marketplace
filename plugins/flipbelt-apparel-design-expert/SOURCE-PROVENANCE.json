@@ -1,7 +1,7 @@
 {
   "role": "team-skill-package",
   "target_plugin": "flipbelt-apparel-design-expert",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "workflow_sources": {
     "skills/design-seamless-patterns/SKILL.md": {
       "source": "design-seamless-patterns/SKILL.md",
