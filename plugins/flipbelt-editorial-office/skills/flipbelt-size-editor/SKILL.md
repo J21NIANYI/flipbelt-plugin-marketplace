@@ -9,7 +9,7 @@ description: Create or revise interactive FlipBelt V2 size_guide pages and match
 
 ## 交互尺码页
 
-新建和改版均执行 [尺码页标准](references/size-policy.md) 和 [交互交付约定](../flipbelt-editorial-chief/references/dynamic-html.md)。先从当前知识连接核对适用的规范、产品与已发布参考页。只复用结构、版式和交互。按当款证据填写数据、分支和提示。交付单个交互正文，保留同一对象内供搜索及连接器使用的同步章节。交由 [尺码审校](../flipbelt-editorial-review/references/size-checks.md) 检查。
+新建和改版均执行 [尺码页标准](references/size-policy.md) 和 [交互交付约定](../flipbelt-editorial-chief/references/dynamic-html.md)。先从当前知识连接核对适用的规范、产品与已发布参考页。只复用结构、版式和交互。按当款证据填写数据、分支和提示。男款、女款的身高体重推荐矩阵各用 15 行 × 6 列，纵轴为体重，横轴为身高。行列数只计算数据区。交付单个交互正文，保留同一对象内供搜索及连接器使用的同步章节。交由 [尺码审校](../flipbelt-editorial-review/references/size-checks.md) 检查。
 
 ## 腰围选码与试穿研究
 
