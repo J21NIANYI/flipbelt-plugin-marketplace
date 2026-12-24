@@ -58,6 +58,6 @@ FlipBelt 员工使用的 ChatGPT 与 Codex 插件分发仓库。仓库保持公�
 
 Product Intelligence 的 `shared/` 与 `skills/` 从本地唯一真源 `flipbelt-product-intelligence@f9c3f95adc15c40f6ae3873f1e475ab3b080a868` 单向同步，源版本为 `0.5.0`。本仓只保留团队插件名、分发 SemVer、Workspace `.app.json`、Marketplace 清单、公开说明和验证适配；完整来源与同步树摘要见 `SOURCE-PROVENANCE.json`。
 
-编辑部团队版 `1.3.0` 从私有编辑部分发基线单向生成。八项 Skill 入口及领域写作/审校规则保持同步；团队适配仅保留只读知识入口，不包含私有连接声明、写入工具入口、内部术语库、本机凭据工具或历史发布快照。差异、来源哈希和更新方法见 [编辑部分发说明](plugins/flipbelt-editorial-office/README.md)。
+编辑部团队版 `1.5.0` 从私有编辑部分发基线单向生成。八项 Skill 入口及领域写作/审校规则保持同步；团队适配仅保留只读知识入口，不包含私有连接声明、写入工具入口、内部术语库、本机凭据工具或历史发布快照。差异、来源哈希和更新方法见 [编辑部分发说明](plugins/flipbelt-editorial-office/README.md)。
 
 AI 资产中心 0.2.0 本次固定来源为 `ed0c4039fb23ad33c5796f0dbeb8afb25af4b792`，九个源文件与前一分发的内容一致，两项 Skills 的六个文件逐字节复制。技能能力与插件版本保持不变，以市场 revision 标记必需 App 的替换；来源记录独立于其他插件。团队专属适配为必需资产 App 引用，保留既有四个插件及其 Knowledge 连接、来源和权限规则。
