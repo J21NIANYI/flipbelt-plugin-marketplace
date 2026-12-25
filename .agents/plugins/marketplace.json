@@ -55,7 +55,7 @@
     },
     {
       "name": "flipbelt-ui-ux-studio",
-      "version": "0.1.32",
+      "version": "0.1.33",
       "source": {
         "source": "local",
         "path": "./plugins/flipbelt-ui-ux-studio"
