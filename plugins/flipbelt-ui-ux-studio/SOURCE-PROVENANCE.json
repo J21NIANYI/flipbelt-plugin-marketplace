@@ -1,0 +1,9 @@
+{
+  "role": "public-skills-only",
+  "version": "0.1.31",
+  "files": {
+    ".codex-plugin/plugin.json": "63f80807d42d17161a9a0bac1a60cae8ce83133b4548226ec22b0d3e799aae3a",
+    "skills/use-company-ui/SKILL.md": "fc3b1bed9c5625a5bef5eb358f45db119cf53064bae28d57cfcd2c24a23a7a18",
+    "skills/check-company-ui/SKILL.md": "511e0b80a04b4f1ba887cbbb2fc426aa8f7581e79a32d2ec53e8f0ef1528ccb2"
+  }
+}

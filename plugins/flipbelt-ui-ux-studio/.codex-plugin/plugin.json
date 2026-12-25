@@ -1,0 +1,21 @@
+{
+  "name": "flipbelt-ui-ux-studio",
+  "version": "0.1.31",
+  "description": "从公司 UI 资产库取用组件，核对版本并审查页面。公司 MCP 需另行授权连接。",
+  "author": {
+    "name": "FlipBelt"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "FlipBelt UI/UX Studio",
+    "shortDescription": "公司 UI 资产取用与界面审查",
+    "longDescription": "按任务查询组件、模板和设计规范，核对资产库与 MCP 的版本，验证交互、可访问性和回退方案。安装后请在公司 UI 资产库领用 MCP。",
+    "developerName": "FlipBelt",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "帮我按当前公司 UI 规范选择列表页组件。",
+      "检查这个页面的状态反馈、间距与窄屏表现。"
+    ]
+  }
+}
