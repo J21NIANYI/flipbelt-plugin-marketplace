@@ -1,6 +1,6 @@
 {
   "name": "flipbelt-ui-ux-studio",
-  "version": "0.1.32",
+  "version": "0.1.33",
   "description": "从公司 UI 资产库取用组件，核对版本并审查页面。公司 MCP 需另行授权连接。",
   "author": {
     "name": "FlipBelt"
