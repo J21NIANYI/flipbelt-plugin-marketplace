@@ -15,6 +15,7 @@ EXPECTED = {
     "flipbelt-editorial-office": 8,
     "flipbelt-ai-asset-center": 2,
     "flipbelt-apparel-design-expert": 5,
+    "flipbelt-ui-ux-studio": 2,
 }
 SEMVER = re.compile(r"^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$")
 SECRET = re.compile(
@@ -312,6 +313,30 @@ def validate_ai_asset(errors: list[str]) -> None:
         errors.append("ai-asset: distribution file or tree hashes mismatch")
 
 
+def validate_ui(root, entries, errors):
+    name = "flipbelt-ui-ux-studio"
+    folder = root / "plugins" / name
+    files = {".codex-plugin/plugin.json", "skills/use-company-ui/SKILL.md", "skills/check-company-ui/SKILL.md"}
+    actual = {p.relative_to(folder).as_posix() for p in folder.rglob("*") if p.is_file() or p.is_symlink()}
+    if actual != files | {"SOURCE-PROVENANCE.json"} or any(p.is_symlink() for p in folder.rglob("*")):
+        errors.append("UI: file outside public allowlist")
+        return
+    info = load_json(folder / ".codex-plugin/plugin.json", errors)
+    version = info.get("version")
+    entry = next((p for p in entries if p.get("name")==name), {})
+    if set(info) != {"name","description","version","author","skills","interface"} or entry.get("version") != version:
+        errors.append("UI: invalid plugin fields or version mismatch")
+    if entry.get("policy") != {"installation":"AVAILABLE","authentication":"ON_USE"}:
+        errors.append("UI: unexpected policy")
+    data = {k:(folder/k).read_bytes() for k in files}
+    public = {"role":"public-skills-only","version":version,
+              "files":{k:hashlib.sha256(raw).hexdigest() for k,raw in data.items()}}
+    if load_json(folder / "SOURCE-PROVENANCE.json", errors) != public:
+        errors.append("UI: public file digest mismatch")
+    if any(re.search(rb"https?://|localhost|127\.0\.0\.1|mcpServers|api[_-]?key", raw, re.I) for raw in data.values()):
+        errors.append("UI: unexpected endpoint or connection data")
+
+
 def main() -> int:
     errors: list[str] = []
     marketplace = load_json(MARKETPLACE, errors)
@@ -416,6 +441,7 @@ def main() -> int:
         if marker not in review_text:
             errors.append(f"flipbelt-product-intelligence: Review Specialist missing contract marker {marker}")
 
+    validate_ui(ROOT, entries, errors)
     validate_editorial(errors)
     validate_ai_asset(errors)
 
