@@ -1,8 +1,8 @@
 {
   "role": "public-skills-only",
-  "version": "0.1.35",
+  "version": "0.1.36",
   "files": {
-    ".codex-plugin/plugin.json": "4ae4ca25afc1cc537d41a06b38dc3408211acb0f8cb613048caf4e3c304f0ca4",
+    ".codex-plugin/plugin.json": "b8ac9b2395f5d3433bdca8bcb7d98f9578a968c4d9b93ab60bf72be1994f0651",
     "skills/use-company-ui/SKILL.md": "fc3b1bed9c5625a5bef5eb358f45db119cf53064bae28d57cfcd2c24a23a7a18",
     "skills/check-company-ui/SKILL.md": "511e0b80a04b4f1ba887cbbb2fc426aa8f7581e79a32d2ec53e8f0ef1528ccb2"
   }
